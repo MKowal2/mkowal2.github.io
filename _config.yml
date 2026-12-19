@@ -51,6 +51,10 @@ defaults:
       type: pages
     values:
       layout: default
+  - scope:
+      path: "hobbies/cooking/our-family-table"
+    values:
+      sitemap: false
 
 # Sass
 sass:
@@ -62,6 +66,7 @@ include:
   - _pages
   - files
 exclude:
+  - hobbies/cooking/our-family-table/AGENTS.md
   - .sass-cache
   - .jekyll-cache
   - Gemfile

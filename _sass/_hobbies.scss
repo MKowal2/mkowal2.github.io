@@ -187,6 +187,16 @@
   background-color: $color-cream;
   padding: $space-12 0;
 
+  &__book {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-2;
+    margin-top: $space-5;
+    color: #63351c;
+    font: italic 1.3rem $font-serif;
+    &:hover, &:focus-visible { text-decoration: underline; }
+  }
+
   @media (min-width: $bp-md) {
     padding: $space-16 0;
   }

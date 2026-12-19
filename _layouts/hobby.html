@@ -18,6 +18,12 @@ layout: default
     {% if page.description %}
       <p class="hobby-header__description">{{ page.description }}</p>
     {% endif %}
+    {% if page.cookbook %}
+      <a class="hobby-header__book" href="{{ page.cookbook | relative_url }}" rel="nofollow">
+        <img src="{{ page.cookbook | append: 'sunflowers.webp' | relative_url }}" width="54" height="36" alt="">
+        Our Family Table <span aria-hidden="true">→</span>
+      </a>
+    {% endif %}
   </div>
 </header>
 

@@ -1,0 +1,67 @@
+---
+layout: none
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fcf9f1">
+  <title>Our Family Table</title>
+  <link rel="icon" href="sunflowers.webp">
+  <link rel="stylesheet" href="book.css">
+  <script defer src="book.js"></script>
+</head>
+<body>
+  <div class="paper">
+    <header class="bar">
+      <a id="back" class="action" href="../">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+        <span>Cooking</span>
+      </a>
+      <a id="print" class="action" href="print/Our-Family-Table.pdf" target="_blank" rel="noopener">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></svg>
+        <span>Print book</span>
+      </a>
+      <a id="add" class="action primary" href="https://docs.google.com/forms/d/e/1FAIpQLSespOo08C7GmhQaR1seMFPfSFsd81wIGZNhoIwv2HY9TqjdrQ/viewform" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+        Add a recipe
+      </a>
+    </header>
+    <main>
+      <section id="index">
+        <div class="title">
+          <img src="sunflowers.webp" width="780" height="520" alt="">
+          <div>
+            <p class="kicker ornament">The Kowal family</p>
+            <h1>Our Family Table</h1>
+          </div>
+        </div>
+        <div class="tools" hidden>
+          <nav aria-label="Chapters" id="chapters"></nav>
+          <label class="search">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input type="search" placeholder="Find a dish or ingredient" aria-label="Find a dish or ingredient" autocapitalize="off">
+          </label>
+        </div>
+        <p id="count" aria-live="polite" class="sr"></p>
+        <div id="cards"></div>
+        <div id="empty" hidden><p>No matching recipes in this chapter.</p><button type="button">Show all recipes</button></div>
+        <div id="fallback">
+          <p><a href="print/Our-Family-Table.pdf">Read the complete cookbook (PDF)</a></p>
+        </div>
+      </section>
+      <article id="recipe" hidden></article>
+    </main>
+    <footer>
+      <div class="ornament">Christmas 2026</div>
+      <a href="print/Our-Family-Table.pdf" target="_blank" rel="noopener">Full book</a>
+      <span aria-hidden="true"> · </span>
+      <a href="print/Blank-Recipe-Sheet.pdf" target="_blank" rel="noopener">Blank recipe sheet</a>
+    </footer>
+  </div>
+</body>
+</html>

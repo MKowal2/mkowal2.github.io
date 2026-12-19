@@ -1,0 +1,175 @@
+* {box-sizing:border-box}
+[hidden] {display:none !important}
+:root {
+  --paper:#fcf9f1; --ink:#4d2c1e; --olive:#485733; --copper:#934823; --gold:#bc8a4a;
+  --rule:#d6bc91; --light:#e5d6bc; --muted:#705740;
+  --serif:Baskerville, "Baskerville Old Face", "Iowan Old Style", Georgia, serif;
+  --sans:"Gill Sans", "Gill Sans MT", "Avenir Next", system-ui, sans-serif;
+}
+body {
+  margin:0; padding:0 5vw; background:var(--paper); color:var(--ink);
+  font:1.15rem/1.45 var(--serif); border-top:4px solid #ab7135;
+}
+h1,h2,h3,p,dl,dd {margin:0; font-weight:400}
+button, input {font:inherit; color:inherit}
+button {border:0; padding:0; background:none; cursor:pointer}
+a {color:inherit; text-decoration-thickness:1px; text-underline-offset:4px}
+svg {fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:1.65; width:20px; height:20px; flex:none}
+:focus-visible {outline:2px solid var(--copper); outline-offset:4px}
+.sr {position:absolute; height:1px; width:1px; clip-path:inset(50%); overflow:hidden}
+.paper {max-width:1120px; margin:0 auto}
+.bar,.action,.title,.tools,.search,#chapters,.heading,.ornament,.intro {display:flex; align-items:center}
+.bar {padding:22px 0 0; gap:28px; font:500 1.03rem/1.2 var(--sans)}
+.action {gap:7px; text-decoration:none; min-height:44px}
+#back {margin-right:auto; color:var(--muted)}
+.primary {background:var(--olive); color:white; padding:11px 19px; border-radius:6px}
+.title {justify-content:center; gap:24px; margin:8px 0 35px; text-align:center}
+.title img {width:clamp(160px,19vw,230px); height:auto}
+.kicker {
+  font:600 .76rem/1.35 var(--sans); color:var(--copper);
+  letter-spacing:.145em; text-transform:uppercase;
+}
+.ornament {justify-content:center; gap:1rem; color:var(--olive)}
+.ornament:before,.ornament:after {content:""; width:70px; height:1px; background:var(--gold)}
+.title .kicker {font-size:.86rem; letter-spacing:.235em; margin:7px 0 10px}
+h1 {font-size:clamp(3rem,6.7vw,5.5rem); letter-spacing:-.038em; line-height:1.04}
+.tools {
+  border-top:1px solid var(--gold); border-bottom:1px solid var(--rule);
+  justify-content:space-between; gap:16px;
+}
+#chapters {gap:clamp(16px,2.7vw,44px); flex-wrap:wrap}
+#chapters button {min-height:62px; position:relative; font-size:1.2rem}
+#chapters button[aria-pressed=true] {color:var(--copper)}
+#chapters button[aria-pressed=true]:after {
+  content:""; position:absolute; inset:auto 0 -1px; height:3px; background:var(--copper);
+}
+.search {
+  font:1rem var(--sans); padding:0 12px; gap:9px; border-radius:5px;
+  background:#fffdf8; color:var(--muted); border:1px solid var(--light);
+}
+.search svg {width:18px}
+.search input {background:transparent; border:0; padding:0; min-width:0; height:39px; width:210px}
+.search input::placeholder {color:#776550; opacity:1}
+.search input:focus {outline:0}
+.search:focus-within {outline:2px solid var(--olive)}
+#cards {display:grid; grid-template-columns:repeat(3,1fr); margin:8px 0}
+.card {
+  padding:34px 10px 32px; text-align:center; text-decoration:none;
+  border-bottom:1px solid var(--light); min-width:0;
+}
+.dish {
+  display:block; width:clamp(180px,19vw,232px); max-width:95%; aspect-ratio:1.5;
+  background:url('dishes.webp') no-repeat; background-size:300% 300%; margin:0 auto;
+}
+.flower {background:center / contain no-repeat url('sunflowers.webp')}
+.card .kicker {margin:19px 0 5px; font-size:.71rem; letter-spacing:.18em}
+.card h2 {font-size:clamp(1.5rem,2.35vw,2rem); line-height:1.15; letter-spacing:-.021em; text-wrap:balance}
+.caption,.subtitle,aside p,.credit {font-style:italic}
+.caption {color:var(--muted); font-size:1.1rem; margin-top:4px; text-wrap:balance}
+#empty,#fallback {padding:70px 0 50px; text-align:center}
+#empty button,.heading button {text-decoration:underline; text-underline-offset:4px; color:var(--copper); min-height:44px}
+footer {text-align:center; padding:40px 0 50px; color:var(--muted); font:1rem var(--sans)}
+footer .ornament {font:italic 1.45rem var(--serif); margin-bottom:14px}
+footer span {padding:0 6px}
+@media (hover:hover) {
+  .card:hover h2,.action:not(.primary):hover,#chapters button:hover,a:hover {color:var(--copper)}
+  .card:hover h2,.action:not(.primary):hover {text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px}
+  .primary:hover {background:#334223; color:white}
+}
+@media (prefers-reduced-motion:no-preference) and (hover:hover) {
+  .dish {transition:transform .2s ease-out}
+  .card:hover .dish {transform:translateY(-4px)}
+}
+/* Cooking view */
+#recipe {max-width:990px; margin:auto}
+.intro {justify-content:center; gap:36px; padding:30px 0}
+.intro .dish {margin:0; flex:none; width:clamp(190px,25vw,295px)}
+.intro h1 {font-size:clamp(2.7rem,5vw,4.2rem); margin:9px 0 6px; outline:none; text-wrap:balance}
+.subtitle {font-size:clamp(1.3rem,2.4vw,1.65rem); color:var(--olive); line-height:1.22; text-wrap:balance}
+dl {
+  display:grid; grid-template-columns:repeat(3,1fr);
+  border-block:1px solid var(--rule); padding:19px 0; text-align:center;
+}
+dl div {padding:0 8px}
+dl div+div {border-left:1px solid var(--light)}
+dd {margin-top:4px; font-size:1.28rem; line-height:1.2}
+.columns {display:grid; grid-template-columns:38% 1fr; gap:5%; padding:36px 0 26px;
+  color:#34261e; font:1.13rem/1.55 Athelas, Georgia, serif}
+#recipe h2 {font:italic 2.15rem/1.2 var(--serif); color:var(--olive)}
+.ingredients {padding-right:9%; border-right:1px solid var(--light)}
+.heading {justify-content:space-between}
+.heading button {font:1rem var(--sans)}
+.ingredients h3 {margin:25px 0 8px}
+.ingredients label {display:flex; align-items:flex-start; gap:11px; cursor:pointer; padding:6px 0; line-height:1.4}
+.ingredients input {margin:3px 0 0; width:18px; height:18px; flex:none; accent-color:var(--olive); cursor:pointer}
+.ingredients input:checked+span {color:#776d62; text-decoration:line-through; text-decoration-thickness:1px}
+ol {margin:22px 0 0; list-style:none; padding:0; counter-reset:step}
+li {position:relative; padding-left:35px; margin:0 0 23px; counter-increment:step}
+li:before {content:counter(step) "."; position:absolute; left:0; top:-2px; color:var(--copper); font:italic 1.55rem/1.2 var(--serif)}
+strong {color:var(--ink)}
+aside {padding:19px 24px; border-left:2px solid var(--gold); background:#f6efdf; margin:30px 0 0}
+aside p {margin-top:6px}
+.credit {margin-top:22px; font-size:1rem; color:var(--muted)}
+.related {border-block:1px solid var(--light); padding:26px 0}
+.related a {display:inline-block; margin:13px 30px 7px 0; color:var(--copper)}
+@media (max-width:930px) {
+  #cards {grid-template-columns:repeat(2,1fr)}
+  .card h2 {font-size:1.8rem}
+  .search input {width:180px}
+  #chapters button {font-size:1.07rem}
+  .columns {font-size:1.07rem}
+}
+@media (max-width:780px) {
+  .tools {flex-direction:column-reverse; gap:0; padding-top:14px}
+  .search {width:100%}
+  .search input {flex:1; height:43px}
+  #chapters {width:100%; justify-content:space-between; gap:0 10px}
+  #chapters button {min-height:52px; font-size:1.1rem}
+  .columns {display:block}
+  .ingredients {padding:0 0 25px; border:0; border-bottom:1px solid var(--light); margin-bottom:24px}
+  .ingredients label {padding:9px 0}
+  .intro {gap:17px}
+}
+@media (max-width:620px) {
+  .bar {gap:15px; font-size:.95rem; padding:12px 0 0}
+  .primary {padding:9px 12px}
+  .action {gap:4px}
+  .bar svg {width:17px}
+  .title {flex-direction:column; margin:10px 0 22px; gap:7px}
+  .title img {width:138px}
+  .title .kicker {font-size:.7rem; margin:3px 0 7px}
+  .ornament:before,.ornament:after {width:39px}
+  h1 {font-size:clamp(2.32rem,11.5vw,3.8rem)}
+  #chapters button {font-size:clamp(.9rem,3.95vw,1.08rem)}
+  #cards {display:block; margin:0}
+  .card {display:flex; align-items:center; padding:21px 0; text-align:left; gap:13px}
+  .card .dish {width:31%; flex:none; margin:0}
+  .card .kicker {font-size:.61rem; margin:0 0 4px}
+  .card h2 {font-size:clamp(1.31rem,5.8vw,1.6rem); line-height:1.1}
+  .caption {font-size:1rem; line-height:1.23}
+  .intro {flex-direction:column; padding:23px 0; gap:12px; text-align:center}
+  .intro .dish {width:166px}
+  .intro h1 {font-size:2.55rem; margin:8px 0}
+  .subtitle {font-size:1.3rem}
+  dl {padding:14px 0}
+  dd {font-size:1.05rem; text-wrap:balance}
+  dt.kicker {font-size:.68rem; letter-spacing:.09em}
+  .columns {padding-top:24px}
+  .related a {display:block; margin:0; padding:11px 0}
+  .related h2 {margin-bottom:9px}
+}
+@media (max-width:385px) {
+  .bar {gap:9px; font-size:.9rem}
+  #print svg {display:none}
+  #chapters {gap:0 5px}
+  #chapters button {font-size:3.85vw}
+  .primary {padding:8px}
+}
+@media print {
+  body {padding:0; background:white; border:0}
+  .bar,.tools,footer,.related,.heading button,.ingredients input {display:none}
+  .ingredients input:checked+span {text-decoration:none; color:inherit}
+  .columns {display:grid; font-size:11pt}
+  .intro .dish {display:none}
+  li,aside,.card {break-inside:avoid}
+}

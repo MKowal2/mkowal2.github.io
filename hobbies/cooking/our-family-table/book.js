@@ -15,12 +15,19 @@ const art = [
   'Karins-Curry-Chicken', 'Chicken-Chickpea-Tray-Bake', 'Leek-Bean-Lemon-Stew'
 ];
 
-function picture(id) {
+function picture({id, illustration}) {
   const fig = node('span', 'dish');
   const i = art.indexOf(id);
   fig.setAttribute('aria-hidden', 'true');
   if (i < 0) fig.classList.add('flower');
   else fig.style.backgroundPosition = (i % 3) * 50 + '% ' + Math.floor(i / 3) * 50 + '%';
+  if (illustration === true) {
+    const image = new Image();
+    image.onload = () => {
+      fig.style.background = 'center / contain no-repeat url("art/' + id + '.webp")';
+    };
+    image.src = 'art/' + id + '.webp';
+  }
   return fig;
 }
 
@@ -39,7 +46,7 @@ function card(r) {
   const caption = node('div');
   caption.append(node('p', 'kicker', r.category), node('h2', '', r.dish),
     node('p', 'caption', r.description));
-  a.append(picture(r.id), caption);
+  a.append(picture(r), caption);
   return a;
 }
 
@@ -97,7 +104,11 @@ function detail(r) {
   const title = node('h1', '', r.dish);
   title.tabIndex = -1;
   words.append(node('p', 'kicker', r.category), title, node('p', 'subtitle', r.subtitle));
-  head.append(picture(r.id), words);
+  const figure = node('div', 'recipe-art');
+  const upload = $('footer .photo-link').cloneNode(true);
+  upload.setAttribute('aria-label', 'Add a dish photo for ' + r.dish + ' (Google sign-in)');
+  figure.append(picture(r), upload);
+  head.append(figure, words);
   const measures = node('dl');
   for (const [key, value] of r.timing) {
     const group = node('div');

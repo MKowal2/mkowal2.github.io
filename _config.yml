@@ -66,6 +66,7 @@ include:
   - _pages
   - files
 exclude:
+  - AGENTS.md
   - hobbies/cooking/our-family-table/AGENTS.md
   - .sass-cache
   - .jekyll-cache

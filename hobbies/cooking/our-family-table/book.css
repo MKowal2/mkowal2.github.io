@@ -70,7 +70,16 @@ h1 {font-size:clamp(3rem,6.7vw,5.5rem); letter-spacing:-.038em; line-height:1.04
 #empty button,.heading button {text-decoration:underline; text-underline-offset:4px; color:var(--copper); min-height:44px}
 footer {text-align:center; padding:40px 0 50px; color:var(--muted); font:1rem var(--sans)}
 footer .ornament {font:italic 1.45rem var(--serif); margin-bottom:14px}
-footer span {padding:0 6px}
+.files {display:flex; gap:4px 20px; justify-content:center; flex-wrap:wrap}
+.files a {padding:9px 0}
+.photo-link {
+  display:inline-flex; align-items:center; gap:7px; color:var(--olive);
+  min-height:44px; font:1rem var(--sans); text-decoration:none;
+}
+.photo-link svg {width:17px}
+.photo-link:hover {text-decoration:underline}
+.photo-info {font:italic 1rem/1.4 var(--serif); margin:auto; max-width:370px}
+.recipe-art {flex:none; display:flex; flex-direction:column; align-items:center}
 @media (hover:hover) {
   .card:hover h2,.action:not(.primary):hover,#chapters button:hover,a:hover {color:var(--copper)}
   .card:hover h2,.action:not(.primary):hover {text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px}
@@ -167,7 +176,7 @@ aside p {margin-top:6px}
 }
 @media print {
   body {padding:0; background:white; border:0}
-  .bar,.tools,footer,.related,.heading button,.ingredients input {display:none}
+  .bar,.tools,footer,.related,.heading button,.ingredients input,.recipe-art {display:none}
   .ingredients input:checked+span {text-decoration:none; color:inherit}
   .columns {display:grid; font-size:11pt}
   .intro .dish {display:none}

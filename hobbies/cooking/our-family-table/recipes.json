@@ -473,6 +473,78 @@
     "url": "https://smittenkitchen.com/2019/10/chicken-curry/"
   },
   {
+    "id": "Butter-Chicken",
+    "description": "Tomato cream sauce and warm naan",
+    "category": "Main dishes",
+    "dish": "Butter Chicken",
+    "subtitle": "with tomato cream sauce and warm naan",
+    "credit": "From our family kitchen",
+    "timing": [
+      [
+        "Oven guide",
+        "350°F"
+      ],
+      [
+        "Bake",
+        "About 50 min"
+      ],
+      [
+        "Finish",
+        "In the sauce"
+      ]
+    ],
+    "ingredients": {
+      "Chicken & marinade": [
+        "Chicken pieces",
+        "Plain Greek yogurt, enough to coat",
+        "Garam masala, curry powder and ground cumin",
+        "Garlic, minced",
+        "Salt and black pepper",
+        "Lemon juice, optional",
+        "Cayenne, optional"
+      ],
+      "For the sauce": [
+        "2 to 3 onions, finely chopped",
+        "Ginger, curry powder and garlic powder",
+        "1 can or bottle of tomato purée",
+        "2 sticks (1 cup) butter, plus more to taste",
+        "Cream, to taste"
+      ],
+      "To serve": [
+        "Steamed rice",
+        "Warm naan"
+      ]
+    },
+    "steps": [
+      [
+        "Marinate the chicken.",
+        "Season the yogurt with garam masala, curry powder, cumin, garlic, salt and pepper. Add lemon juice or cayenne if you like. Coat the chicken, cover and marinate in the fridge."
+      ],
+      [
+        "Bake.",
+        "Use 350°F as a guide. Bake the chicken in a single layer until nearly cooked, about 50 minutes for large pieces. Check smaller pieces sooner. Start the sauce while the chicken bakes."
+      ],
+      [
+        "Soften the onions.",
+        "Melt a little of the butter in a wide pan over medium-low heat. Cook the onions, ginger, curry powder and garlic powder for about 2 minutes."
+      ],
+      [
+        "Simmer the tomatoes.",
+        "Stir in the tomato purée and the rest of the butter. Simmer for 10 minutes over medium heat. Turn the heat to low and simmer for 5 minutes more, stirring often."
+      ],
+      [
+        "Add the cream.",
+        "Stir in cream and more butter to taste. Simmer gently for 5 minutes, stirring often."
+      ],
+      [
+        "Finish in the sauce.",
+        "Move the chicken straight into the hot sauce. Simmer for about 5 minutes, or longer if needed, until the thickest piece reaches 165°F (74°C). Spoon over rice."
+      ]
+    ],
+    "illustration": true,
+    "note": "Warm the naan just before you sit down. You’ll want it for the last bit of sauce on your plate. ♥"
+  },
+  {
     "id": "Chicken-Chickpea-Tray-Bake",
     "description": "Tomatoes, potatoes and peppers",
     "category": "Main dishes",

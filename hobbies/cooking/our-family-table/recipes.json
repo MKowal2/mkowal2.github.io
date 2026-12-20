@@ -674,5 +674,140 @@
     ],
     "note": "I usually double this one. Take Cassie’s advice and make the base ahead. Chill it separately from the seasoning. Reheat the stew, then season and sauté the shrimp just before serving.",
     "url": "https://cooking.nytimes.com/recipes/1020828-lemony-shrimp-and-bean-stew"
+  },
+  {
+    "id": "Kalis-Peanut-Soy-Salmon-Bowls",
+    "description": "Mango, avocado and chili",
+    "category": "Main dishes",
+    "dish": "Kali’s Peanut-Soy Salmon Bowls",
+    "subtitle": "with mango, avocado and a little chili heat",
+    "credit": "From Kali’s kitchen",
+    "timing": [
+      [
+        "Salmon",
+        "1 to 2 lb"
+      ],
+      [
+        "Air fry",
+        "380°F · 12 min"
+      ],
+      [
+        "Bake",
+        "425°F · 10 min"
+      ]
+    ],
+    "ingredients": {
+      "For the salmon": [
+        "1 to 2 lb salmon fillets",
+        "⅓ cup soy sauce",
+        "1 heaping Tbsp honey",
+        "1 heaping Tbsp creamy peanut butter",
+        "1 Tbsp fried chili in oil",
+        "2 Tbsp rice wine vinegar",
+        "1 tsp onion powder",
+        "1 tsp garlic powder",
+        "1-inch piece of ginger, grated"
+      ],
+      "For the bowls": [
+        "Cooked rice, arugula or both",
+        "Diced cucumber and mango",
+        "Cooked, shelled edamame",
+        "Sliced avocado",
+        "Sliced green onion and cilantro",
+        "Dried seaweed, torn into strips"
+      ]
+    },
+    "steps": [
+      [
+        "Make the sauce.",
+        "Whisk the peanut butter and honey with the rice wine vinegar. Add the soy sauce a little at a time, whisking until smooth. Stir in the chili oil with its crispy bits, both powders and the ginger."
+      ],
+      [
+        "Coat the salmon.",
+        "Set aside a few spoonfuls of sauce for the bowls before adding the fish. Cut the salmon into even portions and coat with the remaining sauce."
+      ],
+      [
+        "Air fry or bake.",
+        "Arrange the salmon in a single layer, skin side down if it has skin. Air fry at 380°F for about 12 minutes, or bake on a lined sheet at 425°F for about 10 minutes."
+      ],
+      [
+        "Check the thickest piece.",
+        "Thin pieces cook faster, so check them early. The salmon is ready when the centre reaches 145°F (63°C)."
+      ],
+      [
+        "Build the bowls.",
+        "Start with rice, arugula or a little of each. Add the salmon, cucumber, mango, edamame and avocado. Spoon on the reserved sauce and scatter green onion, cilantro and seaweed over the top."
+      ]
+    ],
+    "illustration": true,
+    "note": "Put the toppings on the table so everyone can make their own bowl. Save the seaweed for last so it stays crisp."
+  },
+  {
+    "id": "Sausage-Chickpea-Soup",
+    "description": "Little shells and fire-roasted tomatoes",
+    "category": "Main dishes",
+    "dish": "Sausage & Chickpea Soup",
+    "subtitle": "with little shells and fire-roasted tomatoes",
+    "credit": "Adapted from Cooking Light’s Chickpea & Sausage Minestrone",
+    "timing": [
+      [
+        "Serves",
+        "6"
+      ],
+      [
+        "Soften vegetables",
+        "10 min"
+      ],
+      [
+        "Simmer",
+        "5 min"
+      ]
+    ],
+    "ingredients": {
+      "For the base": [
+        "1 Tbsp olive oil",
+        "1 hot Italian turkey sausage (4 oz), casing removed",
+        "1 cup diced onion",
+        "1 cup diced carrot",
+        "½ cup diced celery",
+        "2 Tbsp chopped flat-leaf parsley",
+        "2 tsp chopped fresh thyme",
+        "¼ tsp crushed red pepper",
+        "5 garlic cloves, chopped"
+      ],
+      "For the soup": [
+        "¾ cup dry small pasta shells",
+        "1 can (15 oz) unsalted chickpeas, drained and rinsed",
+        "1 can (15 oz) fire-roasted diced tomatoes with their juices",
+        "4 cups unsalted chicken stock",
+        "½ tsp kosher salt",
+        "¼ tsp freshly ground black pepper"
+      ]
+    },
+    "steps": [
+      [
+        "Cook the shells.",
+        "Boil the pasta in plain water according to the package directions. Drain it while the shells still have a little bite."
+      ],
+      [
+        "Brown the sausage.",
+        "While the pasta cooks, warm the olive oil in a soup pot over medium-high heat. Break the sausage into small crumbles with a wooden spoon as it browns, about 3 minutes."
+      ],
+      [
+        "Soften the vegetables.",
+        "Stir in the onion, carrot, celery, parsley, thyme, red pepper and garlic. Cook for about 10 minutes, stirring often, until the carrots start to soften."
+      ],
+      [
+        "Simmer.",
+        "Add the chickpeas, tomatoes and their juices, and the chicken stock. Scrape up the browned bits from the bottom. Bring to a boil, then lower the heat and simmer for 5 minutes."
+      ],
+      [
+        "Finish the soup.",
+        "Check that the turkey sausage has reached 165°F (74°C). Stir in the shells, salt and black pepper. Give the pasta a minute to warm through, then ladle into bowls."
+      ]
+    ],
+    "illustration": true,
+    "note": "If you’re planning on leftovers, keep the shells separate. Add them to each bowl so they don’t soak up all the broth.",
+    "url": "https://resurrectingdinner.blogspot.com/2014/01/chickpea-sausage-minestrone.html"
   }
 ]

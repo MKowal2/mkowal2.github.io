@@ -22,4 +22,4 @@ The recipe form accepts optional shared photo links without a Google login. A se
 
 ## Cover and QR codes
 
-The five writing lines stay above the two codes on page one. The left code opens this cookbook and the right one opens the recipe responder form. The two destinations must also work as PDF links. Whenever either URL changes, update source/assemble.py in the master workspace, regenerate the cover and complete PDF, and decode both codes from the rendered page. The website's Add a recipe link must match the right-hand code.
+The approved two-page Cover.pdf matches the opening of the full book. Keep the three watercolor portraits on page one and the dedication with both codes on page two. Contents start on page three of the full book. The left code opens this cookbook and the right one opens the recipe responder form. The two destinations must also work as PDF links. Whenever either URL changes, update source/assemble.py in the master workspace, regenerate both PDFs, and decode both codes from the rendered second page. The website's Add a recipe link must match the right-hand code. Keep the original photographs private.

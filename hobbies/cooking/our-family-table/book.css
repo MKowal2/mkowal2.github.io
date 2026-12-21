@@ -128,12 +128,14 @@ aside p {margin-top:6px}
   #chapters button {font-size:1.07rem}
   .columns {font-size:1.07rem}
 }
-@media (max-width:780px) {
+@media (max-width:960px) {
   .tools {flex-direction:column-reverse; gap:0; padding-top:14px}
   .search {width:100%}
   .search input {flex:1; height:43px}
   #chapters {width:100%; justify-content:space-between; gap:0 10px}
   #chapters button {min-height:52px; font-size:1.1rem}
+}
+@media (max-width:780px) {
   .columns {display:block}
   .ingredients {padding:0 0 25px; border:0; border-bottom:1px solid var(--light); margin-bottom:24px}
   .ingredients label {padding:9px 0}
@@ -149,7 +151,6 @@ aside p {margin-top:6px}
   .title .kicker {font-size:.7rem; margin:3px 0 7px}
   .ornament:before,.ornament:after {width:39px}
   h1 {font-size:clamp(2.32rem,11.5vw,3.8rem)}
-  #chapters button {font-size:clamp(.9rem,3.95vw,1.08rem)}
   #cards {display:block; margin:0}
   .card {display:flex; align-items:center; padding:21px 0; text-align:left; gap:13px}
   .card .dish {width:31%; flex:none; margin:0}
@@ -167,11 +168,13 @@ aside p {margin-top:6px}
   .related a {display:block; margin:0; padding:11px 0}
   .related h2 {margin-bottom:9px}
 }
+@media (max-width:540px) {
+  #chapters {justify-content:center; gap:0 2%; padding:4px 0}
+  #chapters button {flex:0 0 32%; min-height:44px; font-size:clamp(.88rem,4vw,1.08rem)}
+}
 @media (max-width:385px) {
   .bar {gap:9px; font-size:.9rem}
   #print svg {display:none}
-  #chapters {gap:0 5px}
-  #chapters button {font-size:3.85vw}
   .primary {padding:8px}
 }
 @media print {

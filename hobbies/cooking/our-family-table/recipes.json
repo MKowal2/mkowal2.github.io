@@ -67,6 +67,60 @@
     "url": "https://cooking.nytimes.com/recipes/1027004-creamy-sesame-ginger-dressing"
   },
   {
+    "id": "Your-Favourite-Brie",
+    "description": "Cherry tomatoes and garlic",
+    "category": "Salads & sides",
+    "dish": "Tiny Township Baked Brie",
+    "subtitle": "with cherry tomatoes and garlic",
+    "credit": "",
+    "timing": [
+      [
+        "Oven",
+        "350°F"
+      ],
+      [
+        "Bake",
+        "25 min"
+      ],
+      [
+        "Serve",
+        "Warm"
+      ]
+    ],
+    "ingredients": {
+      "For the skillet": [
+        "1 package double-cream Brie"
+      ],
+      "For the topping": [
+        "1 handful cherry tomatoes, washed and halved",
+        "2 garlic cloves, minced",
+        "2 green onions, thinly sliced",
+        "1 Tbsp olive oil",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    "steps": [
+      [
+        "Set up the skillet.",
+        "Heat the oven to 350°F. Unwrap the Brie and set it in a small cast-iron skillet, leaving the rind intact."
+      ],
+      [
+        "Toss the tomatoes.",
+        "Mix the tomatoes, garlic and green onions in a bowl. Add the olive oil, season with salt and pepper and toss until the tomatoes glisten."
+      ],
+      [
+        "Top the Brie.",
+        "Spoon the tomato mixture over the cheese. Scrape the last bits of garlic and oil out of the bowl and onto the Brie."
+      ],
+      [
+        "Bake and serve.",
+        "Bake for 25 minutes, until the tomatoes have softened and the cheese gives way in the middle. Set the skillet on a trivet and serve warm."
+      ]
+    ],
+    "illustration": true,
+    "note": "When you cut into the Brie, scoop up a little of the warm tomato and garlic with every bite."
+  },
+  {
     "id": "Matts-Guac",
     "description": "Extra lime and corn chips",
     "category": "Taco night",
@@ -809,5 +863,137 @@
     "illustration": true,
     "note": "If you’re planning on leftovers, keep the shells separate. Add them to each bowl so they don’t soak up all the broth.",
     "url": "https://resurrectingdinner.blogspot.com/2014/01/chickpea-sausage-minestrone.html"
+  },
+  {
+    "id": "Curry-Chicken-and-Cauliflower",
+    "description": "Black beans and fresh basil",
+    "category": "Main dishes",
+    "dish": "Curry Chicken & Cauliflower",
+    "subtitle": "with black beans and fresh basil",
+    "credit": "",
+    "timing": [
+      [
+        "Oven",
+        "350°F"
+      ],
+      [
+        "Bake",
+        "30 to 35 min"
+      ],
+      [
+        "Simmer",
+        "5 min"
+      ]
+    ],
+    "ingredients": {
+      "Chicken & marinade": [
+        "6 to 8 boneless chicken thighs",
+        "⅓ cup Greek yogurt",
+        "2 Tbsp lemon juice",
+        "1 Tbsp minced garlic",
+        "1 Tbsp garam masala",
+        "1 tsp black pepper, or to taste"
+      ],
+      "For the sauce": [
+        "1 jar or can strained tomato purée or tomato sauce",
+        "1 tsp grated ginger",
+        "1 Tbsp minced garlic",
+        "1 Tbsp garam masala",
+        "2 Tbsp curry powder",
+        "⅓ cup cream",
+        "2 knobs of butter",
+        "1 can black beans, drained"
+      ],
+      "To serve": [
+        "Cauliflower, cut into florets",
+        "Fresh basil leaves"
+      ]
+    },
+    "steps": [
+      [
+        "Marinate the chicken.",
+        "Mix the yogurt, lemon juice, garlic, garam masala and pepper. Turn the thighs in the marinade to coat. Cover and refrigerate while the oven heats to 350°F."
+      ],
+      [
+        "Bake the thighs.",
+        "Arrange the chicken in a single layer in a baking dish. Bake for 30 to 35 minutes, or until the thickest part of each thigh reaches 165°F (74°C)."
+      ],
+      [
+        "Make the sauce.",
+        "Meanwhile, pour the tomato purée into a wide pan. Stir in the ginger, garlic, garam masala and curry powder. Warm over low heat, then stir in the cream and butter until smooth."
+      ],
+      [
+        "Steam the cauliflower.",
+        "Set the florets in a steamer over simmering water. Cover and steam until a fork slips easily into the stems."
+      ],
+      [
+        "Finish the curry.",
+        "Nestle the cooked chicken in the sauce and simmer gently for 5 minutes. Stir in the black beans and heat through."
+      ],
+      [
+        "Serve.",
+        "Divide the steamed cauliflower among bowls. Spoon the chicken, beans and sauce over the florets and finish with fresh basil."
+      ]
+    ],
+    "illustration": true
+  },
+  {
+    "id": "Crepe-Crepe-Crepe-Oh-My",
+    "description": "Chocolate, fruit and nuts",
+    "category": "Desserts",
+    "dish": "Trev’s Crêpes",
+    "subtitle": "with melted chocolate, fruit and crushed nuts",
+    "credit": "",
+    "timing": [
+      [
+        "Heat",
+        "Medium-low"
+      ],
+      [
+        "Batter",
+        "Thin and pourable"
+      ],
+      [
+        "Flip",
+        "When set"
+      ]
+    ],
+    "ingredients": {
+      "For the batter": [
+        "½ cup all-purpose flour",
+        "1 cup milk",
+        "A dash of cinnamon",
+        "A dash of vanilla"
+      ],
+      "For the topping": [
+        "Melted chocolate",
+        "A mix of your favourite fruits",
+        "Crushed nuts, for crunch"
+      ],
+      "Optional extras": [
+        "Melted peanut butter",
+        "Ice cream"
+      ]
+    },
+    "steps": [
+      [
+        "Whisk the batter.",
+        "Put the flour and cinnamon in a bowl. Whisk in a splash of milk to make a smooth paste, then gradually add the rest of the milk and the vanilla. The batter should flow easily off the whisk."
+      ],
+      [
+        "Swirl the pan.",
+        "Warm a nonstick skillet over medium-low heat. Pour in a little batter and immediately tilt the pan in a circle to coat the bottom in a thin, even layer."
+      ],
+      [
+        "Turn the crêpe.",
+        "When the top has set and the edges lift easily, slide a spatula underneath and flip. Cook the second side until lightly golden, then slip the crêpe onto a plate. Repeat with the remaining batter."
+      ],
+      [
+        "Add the toppings.",
+        "Fold the warm crêpes into quarters. Drizzle with melted chocolate, add the fruit and scatter crushed nuts over the top."
+      ]
+    ],
+    "illustration": true,
+    "note": "Crêpe, crêpe, crêpe, oh my! Try melted peanut butter or a scoop of ice cream."
   }
 ]

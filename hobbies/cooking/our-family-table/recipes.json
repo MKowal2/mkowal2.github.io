@@ -995,5 +995,144 @@
     ],
     "illustration": true,
     "note": "Crêpe, crêpe, crêpe, oh my! Try melted peanut butter or a scoop of ice cream."
+  },
+  {
+    "id": "Kalis-Apple-Fritters",
+    "description": "Oats and cinnamon",
+    "category": "Desserts",
+    "dish": "Kali’s “Better than Matt’s” Apple Fritters",
+    "subtitle": "baked with oats and cinnamon",
+    "credit": "",
+    "timing": [
+      [
+        "Oven",
+        "375°F"
+      ],
+      [
+        "Bake",
+        "14 to 18 min"
+      ],
+      [
+        "Cool",
+        "5 to 10 min"
+      ]
+    ],
+    "ingredients": {
+      "For the fritters": [
+        "100 g apple (about 1 small to medium apple)",
+        "1 large egg",
+        "1 Tbsp coconut oil, melted and cooled slightly",
+        "¼ tsp vanilla extract",
+        "25 g almond flour",
+        "25 g porridge oats",
+        "1 tsp ground cinnamon",
+        "¼ tsp baking powder",
+        "1 Tbsp brown sugar, optional",
+        "A small pinch of salt"
+      ],
+      "To finish, optional": [
+        "Cinnamon sugar",
+        "Maple syrup",
+        "Powdered sugar"
+      ]
+    },
+    "steps": [
+      [
+        "Prep the apple.",
+        "Heat the oven to 375°F (190°C), or 355°F (180°C) with the fan on. Line a tray with parchment. Peel the apple if you like. Dice it into ¼-inch pieces and pat dry if juicy."
+      ],
+      [
+        "Mix the batter.",
+        "Whisk the egg, oil and vanilla. Stir in the almond flour, oats, cinnamon, baking powder, salt and optional brown sugar. Fold in the apple."
+      ],
+      [
+        "Let it rest.",
+        "Give the oats 5 minutes to soak up the liquid. If the batter is still runny, stir in another teaspoon of almond flour or oats."
+      ],
+      [
+        "Shape and bake.",
+        "Drop heaped tablespoons onto the tray, leaving space between them. Flatten to about ½ inch thick. Bake for 14 to 18 minutes, until the edges are golden, the centres are set and the apple is tender."
+      ],
+      [
+        "Finish while warm.",
+        "For extra colour, put the fritters on a bare broiler-safe pan and broil for 1 to 2 minutes, watching closely. Let them firm up on the tray for 5 to 10 minutes. Finish with cinnamon sugar, maple syrup or powdered sugar."
+      ]
+    ],
+    "illustration": true,
+    "note": "Kali bumped the apple up from 70 g to 100 g so you get a little in every bite."
+  },
+  {
+    "id": "Keto-Strawberry-Cheesecake",
+    "description": "Almond crust",
+    "category": "Desserts",
+    "dish": "Keto Cheesecake with Strawberry Topping",
+    "subtitle": "on a toasted almond crust",
+    "credit": "",
+    "timing": [
+      [
+        "Pan",
+        "9-inch springform"
+      ],
+      [
+        "Bake",
+        "45 to 55 min"
+      ],
+      [
+        "Chill",
+        "At least 4 hr"
+      ]
+    ],
+    "ingredients": {
+      "Almond crust": [
+        "1½ cups almond flour",
+        "4 Tbsp butter, melted",
+        "2 Tbsp powdered keto sweetener",
+        "½ tsp cinnamon, optional",
+        "A pinch of salt"
+      ],
+      "Filling": [
+        "24 oz cream cheese (3 bricks)",
+        "¾ cup powdered keto sweetener",
+        "½ cup sour cream",
+        "2 tsp vanilla extract",
+        "1 Tbsp lemon juice",
+        "¼ tsp salt",
+        "4 eggs, separated",
+        "¼ tsp cream of tartar"
+      ],
+      "Strawberry topping": [
+        "2 cups strawberries, hulled and halved",
+        "2 to 3 Tbsp powdered keto sweetener",
+        "1 Tbsp lemon juice",
+        "A pinch of salt"
+      ]
+    },
+    "steps": [
+      [
+        "Bake the crust.",
+        "Heat the oven to 350°F. Line the base with parchment and grease the sides. Mix the crust ingredients, press into the pan and bake until lightly golden. Cool the crust. Lower the oven to 325°F."
+      ],
+      [
+        "Beat the filling.",
+        "Start with room-temperature cream cheese, sour cream and eggs. Beat the cheese and sweetener until smooth. Mix in the sour cream, vanilla, lemon juice and salt, then the yolks one at a time."
+      ],
+      [
+        "Fold in the whites.",
+        "In a clean bowl, beat the whites with the cream of tartar to stiff peaks. Gently fold into the filling in three additions. Pour over the crust."
+      ],
+      [
+        "Bake with steam.",
+        "Set a pan of hot water on the bottom rack. Bake the cheesecake on the middle rack for 45 to 55 minutes. Look for set edges and a slight wobble in the centre. Check that the centre reaches 160°F."
+      ],
+      [
+        "Cool and chill.",
+        "Turn the oven off, crack the door and leave the cake inside for 45 minutes. Refrigerate for at least 4 hours."
+      ],
+      [
+        "Make the topping.",
+        "Simmer the topping ingredients over low heat for 8 to 10 minutes. Mash the berries as they soften. Cool, then spoon over the chilled cake."
+      ]
+    ],
+    "illustration": true
   }
 ]

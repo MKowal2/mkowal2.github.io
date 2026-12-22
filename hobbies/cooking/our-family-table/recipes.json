@@ -121,6 +121,76 @@
     "note": "When you cut into the Brie, scoop up a little of the warm tomato and garlic with every bite."
   },
   {
+    "id": "Chicken-Vegetable-Baguettes",
+    "description": "Roasted peppers and cheese",
+    "category": "Salads & sides",
+    "dish": "Chicken & Vegetable Baguette Appetizers",
+    "subtitle": "with roasted red pepper and melted cheese",
+    "credit": "",
+    "timing": [
+      [
+        "Oven",
+        "375°F"
+      ],
+      [
+        "Chicken",
+        "About 50 min"
+      ],
+      [
+        "Finish",
+        "5 to 8 min"
+      ]
+    ],
+    "ingredients": {
+      "For the chicken": [
+        "1 lb chicken thighs",
+        "Olive oil",
+        "Montreal Chicken seasoning",
+        "Salt, pepper and oregano, to taste",
+        "A pinch of cayenne, optional"
+      ],
+      "Vegetables": [
+        "1 red bell pepper",
+        "1 large white onion",
+        "16 medium white mushrooms",
+        "1 tsp minced garlic, divided",
+        "Olive oil, for cooking"
+      ],
+      "To assemble": [
+        "1 French sourdough baguette",
+        "Goat cheese, feta, mozzarella or Brie",
+        "Fresh parsley, chopped"
+      ]
+    },
+    "steps": [
+      [
+        "Season the chicken.",
+        "Rub the thighs with olive oil, Montreal Chicken seasoning, salt, pepper, oregano and cayenne if you like a little heat. Refrigerate while the oven heats to 375°F."
+      ],
+      [
+        "Bake the thighs.",
+        "Bake on a rimmed tray for about 50 minutes, until the thickest part reaches 165°F away from the bone. Let rest, then slice the meat thinly."
+      ],
+      [
+        "Roast the pepper.",
+        "While the chicken cooks, slice the pepper into thin strips. Toss with oil and half the garlic on a separate tray. Roast for 20 to 25 minutes, until soft."
+      ],
+      [
+        "Brown the mushrooms.",
+        "Thinly slice the onion and mushrooms. Sauté in olive oil until golden and tender. Stir in the remaining garlic and cook until fragrant."
+      ],
+      [
+        "Build the toasts.",
+        "Turn the oven down to 300°F. Cut the baguette into ½-inch slices. Arrange on a baking sheet and drizzle with oil. Layer on chicken, mushrooms, onion, peppers, a little cheese and parsley."
+      ],
+      [
+        "Serve warm.",
+        "Bake for 5 to 8 minutes, until the cheese softens or melts. Enjoy the party!"
+      ]
+    ],
+    "illustration": true
+  },
+  {
     "id": "Matts-Guac",
     "description": "Extra lime and corn chips",
     "category": "Taco night",
@@ -661,75 +731,6 @@
     "url": "https://cooking.nytimes.com/recipes/1026583-chicken-and-chickpea-tray-bake"
   },
   {
-    "id": "Leek-Bean-Lemon-Stew",
-    "description": "Spinach and shrimp or cod",
-    "category": "Main dishes",
-    "dish": "Leek, Bean & Lemon Stew",
-    "subtitle": "with spinach and your choice of shrimp or cod",
-    "credit": "Adapted from Sue Li, NYT Cooking",
-    "timing": [
-      [
-        "Serves",
-        "4"
-      ],
-      [
-        "With cooked beans",
-        "30 min"
-      ],
-      [
-        "Bean soak",
-        "Overnight"
-      ]
-    ],
-    "ingredients": {
-      "For the seafood": [
-        "1 lb large shrimp, peeled, deveined and tails off, or 1 lb cod in chunks",
-        "1 tsp lemon zest",
-        "1 tsp sweet or smoked paprika",
-        "2 garlic cloves, grated",
-        "Kosher salt and black pepper"
-      ],
-      "For the stew": [
-        "4 Tbsp unsalted butter",
-        "2 large leeks, white and pale green parts only, or 1 large minced onion",
-        "1½ cups cooked white beans with a splash of bean broth, or one 15 oz can cannellini beans, rinsed",
-        "2 cups chicken or vegetable stock",
-        "1 bunch spinach, washed",
-        "2 Tbsp lemon juice",
-        "2 Tbsp chopped parsley, optional",
-        "Toast, for serving"
-      ]
-    },
-    "steps": [
-      [
-        "Start with the beans.",
-        "If using dried beans, soak overnight and drain. Boil in fresh salted water for 30 minutes, then simmer until soft, 1 to 2 hours in all. A pinch of baking soda is optional. Save a little broth."
-      ],
-      [
-        "Season the seafood.",
-        "Toss the shrimp or cod with the zest, paprika, garlic and ¾ tsp each of salt and pepper."
-      ],
-      [
-        "Sauté the shrimp.",
-        "Melt the butter in a pot over medium-high heat. Cook shrimp until pink and just curling, 2 to 3 minutes. Lift out with a slotted spoon. If using cod, hold it for step 5."
-      ],
-      [
-        "Soften the leeks.",
-        "Halve lengthwise, rinse well and slice into ½-inch pieces. Season and cook in the butter over medium heat for 4 to 5 minutes, until soft and golden at the edges."
-      ],
-      [
-        "Simmer.",
-        "Add beans, a splash of bean broth if available and the stock. Bring to a boil, then simmer 8 to 10 minutes. If using cod, poach it in the stew for the last few minutes, until it reaches 145°F."
-      ],
-      [
-        "Finish.",
-        "Wilt in the spinach. Return any shrimp and their juices and heat until opaque. Stir in lemon juice and parsley. Taste for salt and serve with toast."
-      ]
-    ],
-    "note": "I usually double this one. Take Cassie’s advice and make the base ahead. Chill it separately from the seasoning. Reheat the stew, then season and sauté the shrimp just before serving.",
-    "url": "https://cooking.nytimes.com/recipes/1020828-lemony-shrimp-and-bean-stew"
-  },
-  {
     "id": "Kalis-Peanut-Soy-Salmon-Bowls",
     "description": "Mango, avocado and chili",
     "category": "Main dishes",
@@ -795,74 +796,6 @@
     ],
     "illustration": true,
     "note": "Put the toppings on the table so everyone can make their own bowl. Save the seaweed for last so it stays crisp."
-  },
-  {
-    "id": "Sausage-Chickpea-Soup",
-    "description": "Little shells and fire-roasted tomatoes",
-    "category": "Main dishes",
-    "dish": "Sausage & Chickpea Soup",
-    "subtitle": "with little shells and fire-roasted tomatoes",
-    "credit": "Adapted from Cooking Light’s Chickpea & Sausage Minestrone",
-    "timing": [
-      [
-        "Serves",
-        "6"
-      ],
-      [
-        "Soften vegetables",
-        "10 min"
-      ],
-      [
-        "Simmer",
-        "5 min"
-      ]
-    ],
-    "ingredients": {
-      "For the base": [
-        "1 Tbsp olive oil",
-        "1 hot Italian turkey sausage (4 oz), casing removed",
-        "1 cup diced onion",
-        "1 cup diced carrot",
-        "½ cup diced celery",
-        "2 Tbsp chopped flat-leaf parsley",
-        "2 tsp chopped fresh thyme",
-        "¼ tsp crushed red pepper",
-        "5 garlic cloves, chopped"
-      ],
-      "For the soup": [
-        "¾ cup dry small pasta shells",
-        "1 can (15 oz) unsalted chickpeas, drained and rinsed",
-        "1 can (15 oz) fire-roasted diced tomatoes with their juices",
-        "4 cups unsalted chicken stock",
-        "½ tsp kosher salt",
-        "¼ tsp freshly ground black pepper"
-      ]
-    },
-    "steps": [
-      [
-        "Cook the shells.",
-        "Boil the pasta in plain water according to the package directions. Drain it while the shells still have a little bite."
-      ],
-      [
-        "Brown the sausage.",
-        "While the pasta cooks, warm the olive oil in a soup pot over medium-high heat. Break the sausage into small crumbles with a wooden spoon as it browns, about 3 minutes."
-      ],
-      [
-        "Soften the vegetables.",
-        "Stir in the onion, carrot, celery, parsley, thyme, red pepper and garlic. Cook for about 10 minutes, stirring often, until the carrots start to soften."
-      ],
-      [
-        "Simmer.",
-        "Add the chickpeas, tomatoes and their juices, and the chicken stock. Scrape up the browned bits from the bottom. Bring to a boil, then lower the heat and simmer for 5 minutes."
-      ],
-      [
-        "Finish the soup.",
-        "Check that the turkey sausage has reached 165°F (74°C). Stir in the shells, salt and black pepper. Give the pasta a minute to warm through, then ladle into bowls."
-      ]
-    ],
-    "illustration": true,
-    "note": "If you’re planning on leftovers, keep the shells separate. Add them to each bowl so they don’t soak up all the broth.",
-    "url": "https://resurrectingdinner.blogspot.com/2014/01/chickpea-sausage-minestrone.html"
   },
   {
     "id": "Curry-Chicken-and-Cauliflower",
@@ -936,6 +869,348 @@
       ]
     ],
     "illustration": true
+  },
+  {
+    "id": "Leek-Bean-Lemon-Stew",
+    "description": "Spinach and shrimp or cod",
+    "category": "Soups",
+    "dish": "Leek, Bean & Lemon Stew",
+    "subtitle": "with spinach and your choice of shrimp or cod",
+    "credit": "Adapted from Sue Li, NYT Cooking",
+    "timing": [
+      [
+        "Serves",
+        "4"
+      ],
+      [
+        "With cooked beans",
+        "30 min"
+      ],
+      [
+        "Bean soak",
+        "Overnight"
+      ]
+    ],
+    "ingredients": {
+      "For the seafood": [
+        "1 lb large shrimp, peeled, deveined and tails off, or 1 lb cod in chunks",
+        "1 tsp lemon zest",
+        "1 tsp sweet or smoked paprika",
+        "2 garlic cloves, grated",
+        "Kosher salt and black pepper"
+      ],
+      "For the stew": [
+        "4 Tbsp unsalted butter",
+        "2 large leeks, white and pale green parts only, or 1 large minced onion",
+        "1½ cups cooked white beans with a splash of bean broth, or one 15 oz can cannellini beans, rinsed",
+        "2 cups chicken or vegetable stock",
+        "1 bunch spinach, washed",
+        "2 Tbsp lemon juice",
+        "2 Tbsp chopped parsley, optional",
+        "Toast, for serving"
+      ]
+    },
+    "steps": [
+      [
+        "Start with the beans.",
+        "If using dried beans, soak overnight and drain. Boil in fresh salted water for 30 minutes, then simmer until soft, 1 to 2 hours in all. A pinch of baking soda is optional. Save a little broth."
+      ],
+      [
+        "Season the seafood.",
+        "Toss the shrimp or cod with the zest, paprika, garlic and ¾ tsp each of salt and pepper."
+      ],
+      [
+        "Sauté the shrimp.",
+        "Melt the butter in a pot over medium-high heat. Cook shrimp until pink and just curling, 2 to 3 minutes. Lift out with a slotted spoon. If using cod, hold it for step 5."
+      ],
+      [
+        "Soften the leeks.",
+        "Halve lengthwise, rinse well and slice into ½-inch pieces. Season and cook in the butter over medium heat for 4 to 5 minutes, until soft and golden at the edges."
+      ],
+      [
+        "Simmer.",
+        "Add beans, a splash of bean broth if available and the stock. Bring to a boil, then simmer 8 to 10 minutes. If using cod, poach it in the stew for the last few minutes, until it reaches 145°F."
+      ],
+      [
+        "Finish.",
+        "Wilt in the spinach. Return any shrimp and their juices and heat until opaque. Stir in lemon juice and parsley. Taste for salt and serve with toast."
+      ]
+    ],
+    "note": "I usually double this one. Take Cassie’s advice and make the base ahead. Chill it separately from the seasoning. Reheat the stew, then season and sauté the shrimp just before serving.",
+    "url": "https://cooking.nytimes.com/recipes/1020828-lemony-shrimp-and-bean-stew"
+  },
+  {
+    "id": "Sausage-Chickpea-Soup",
+    "description": "Little shells and fire-roasted tomatoes",
+    "category": "Soups",
+    "dish": "Sausage & Chickpea Soup",
+    "subtitle": "with little shells and fire-roasted tomatoes",
+    "credit": "Adapted from Cooking Light’s Chickpea & Sausage Minestrone",
+    "timing": [
+      [
+        "Serves",
+        "6"
+      ],
+      [
+        "Soften vegetables",
+        "10 min"
+      ],
+      [
+        "Simmer",
+        "5 min"
+      ]
+    ],
+    "ingredients": {
+      "For the base": [
+        "1 Tbsp olive oil",
+        "1 hot Italian turkey sausage (4 oz), casing removed",
+        "1 cup diced onion",
+        "1 cup diced carrot",
+        "½ cup diced celery",
+        "2 Tbsp chopped flat-leaf parsley",
+        "2 tsp chopped fresh thyme",
+        "¼ tsp crushed red pepper",
+        "5 garlic cloves, chopped"
+      ],
+      "For the soup": [
+        "¾ cup dry small pasta shells",
+        "1 can (15 oz) unsalted chickpeas, drained and rinsed",
+        "1 can (15 oz) fire-roasted diced tomatoes with their juices",
+        "4 cups unsalted chicken stock",
+        "½ tsp kosher salt",
+        "¼ tsp freshly ground black pepper"
+      ]
+    },
+    "steps": [
+      [
+        "Cook the shells.",
+        "Boil the pasta in plain water according to the package directions. Drain it while the shells still have a little bite."
+      ],
+      [
+        "Brown the sausage.",
+        "While the pasta cooks, warm the olive oil in a soup pot over medium-high heat. Break the sausage into small crumbles with a wooden spoon as it browns, about 3 minutes."
+      ],
+      [
+        "Soften the vegetables.",
+        "Stir in the onion, carrot, celery, parsley, thyme, red pepper and garlic. Cook for about 10 minutes, stirring often, until the carrots start to soften."
+      ],
+      [
+        "Simmer.",
+        "Add the chickpeas, tomatoes and their juices, and the chicken stock. Scrape up the browned bits from the bottom. Bring to a boil, then lower the heat and simmer for 5 minutes."
+      ],
+      [
+        "Finish the soup.",
+        "Check that the turkey sausage has reached 165°F (74°C). Stir in the shells, salt and black pepper. Give the pasta a minute to warm through, then ladle into bowls."
+      ]
+    ],
+    "illustration": true,
+    "note": "If you’re planning on leftovers, keep the shells separate. Add them to each bowl so they don’t soak up all the broth.",
+    "url": "https://resurrectingdinner.blogspot.com/2014/01/chickpea-sausage-minestrone.html"
+  },
+  {
+    "id": "Potato-Leek-Mushroom-Soup",
+    "description": "Roasted garlic",
+    "category": "Soups",
+    "dish": "Creamy Roasted Potato, Leek & Mushroom Soup",
+    "subtitle": "with a whole head of roasted garlic",
+    "credit": "",
+    "timing": [
+      [
+        "Oven",
+        "350°F"
+      ],
+      [
+        "Roast",
+        "30 to 40 min"
+      ],
+      [
+        "Potatoes",
+        "15 to 20 min"
+      ]
+    ],
+    "ingredients": {
+      "For the tray": [
+        "6 to 10 leeks, depending on size, white and light green parts only",
+        "About 12 large mushrooms, sliced",
+        "1 head of garlic or 1½ Tbsp garlic powder",
+        "Olive oil",
+        "Salt and black pepper"
+      ],
+      "For the pot": [
+        "4 to 5 large white baking potatoes, peeled",
+        "1 cup chicken stock, plus more as needed",
+        "Butter, to taste"
+      ],
+      "To finish, optional": [
+        "A splash of cream or milk",
+        "A knob or two of butter",
+        "Buttered sourdough or garlic toast"
+      ]
+    },
+    "steps": [
+      [
+        "Wash the leeks.",
+        "Heat the oven to 350°F. Halve the leeks lengthwise. Cut into pieces 1 to 2 inches long. Swish the layers in cold water, lift them out and pat dry."
+      ],
+      [
+        "Fill the trays.",
+        "Toss the leeks and mushrooms with oil, salt and pepper. Spread in a single layer on trays. If using fresh garlic, slice the top off the head, drizzle with oil, wrap in foil and set alongside."
+      ],
+      [
+        "Roast.",
+        "Turn the vegetables halfway through the 30 to 40 minutes. Pull the mushrooms out when golden. Let the leeks brown at the edges and the garlic soften."
+      ],
+      [
+        "Cook the potatoes.",
+        "Cut into 2-inch chunks. Cover with cold salted water, bring to a boil and simmer until fork-tender, 15 to 20 minutes. Drain and cool for 15 minutes."
+      ],
+      [
+        "Blend briefly.",
+        "Squeeze out the garlic or use the powder. Blend with the cooled vegetables, potatoes, stock and butter in small batches. Stop once smooth so the potatoes don’t turn gluey."
+      ],
+      [
+        "Warm through.",
+        "Thin with stock as needed. Stir over low heat, scraping the pot. Taste for salt and finish with cream or milk, butter and black pepper. Serve with toast."
+      ]
+    ],
+    "illustration": true
+  },
+  {
+    "id": "Squash-Carrot-Cauliflower-Soup",
+    "description": "A swirl of cream",
+    "category": "Soups",
+    "dish": "Roasted Squash, Carrot & Cauliflower Soup",
+    "subtitle": "with roasted garlic and a little cayenne",
+    "credit": "",
+    "timing": [
+      [
+        "Oven",
+        "350°F"
+      ],
+      [
+        "Roast",
+        "About 45 min"
+      ],
+      [
+        "Simmer",
+        "5 to 10 min"
+      ]
+    ],
+    "ingredients": {
+      "For the tray": [
+        "1 large squash, peeled and seeded",
+        "4 large carrots, peeled",
+        "½ to 1 medium head of cauliflower",
+        "1 large white onion, peeled",
+        "1 head of garlic",
+        "Olive oil",
+        "Salt and black pepper"
+      ],
+      "For the soup": [
+        "1½ to 2 cups chicken stock, plus more as needed"
+      ],
+      "To finish, optional": [
+        "A splash of cream",
+        "1 to 2 knobs of butter",
+        "A pinch of cayenne"
+      ]
+    },
+    "steps": [
+      [
+        "Cut the vegetables.",
+        "Heat the oven to 350°F. Cube the squash and cut the carrots into 1-inch pieces. Break the cauliflower into small florets and quarter the onion."
+      ],
+      [
+        "Season the tray.",
+        "Toss the vegetables with olive oil, salt and pepper. Spread in a single layer, leaving space for the edges to brown. Slice the top off the garlic head, drizzle with oil, wrap in foil and tuck it onto the tray."
+      ],
+      [
+        "Roast for about 45 minutes.",
+        "Turn halfway through. Check with a fork and give any firm vegetables another 5 to 10 minutes."
+      ],
+      [
+        "Blend.",
+        "Cool for 15 minutes. Unwrap the garlic carefully and squeeze out the cloves. Once cool enough for your blender, purée with the vegetables and 1½ cups of stock in small batches. Thin with stock until silky."
+      ],
+      [
+        "Simmer gently.",
+        "Pour into a pot and warm over medium-low heat, scraping the bottom. When the edges bubble, turn to low and simmer for 5 to 10 minutes."
+      ],
+      [
+        "Finish.",
+        "Taste for salt and pepper. Stir in cream, butter or a little cayenne if you like. Serve with garlic toast or a grilled cheese sandwich."
+      ]
+    ],
+    "illustration": true
+  },
+  {
+    "id": "Greek-Chicken-Soup",
+    "description": "Greek chicken soup with lemon",
+    "category": "Soups",
+    "dish": "Yiayia’s Avgolemono",
+    "subtitle": "Greek chicken soup with egg and lemon",
+    "credit": "",
+    "timing": [
+      [
+        "Chicken",
+        "6 legs"
+      ],
+      [
+        "Lemons",
+        "1½, or to taste"
+      ],
+      [
+        "Temper",
+        "2 to 3 ladles"
+      ]
+    ],
+    "ingredients": {
+      "For the broth": [
+        "Love",
+        "6 chicken legs",
+        "Water, to cover",
+        "Chicken broth, if needed"
+      ],
+      "For the soup": [
+        "1 onion, diced",
+        "2 to 3 carrots, sliced",
+        "2 to 3 potatoes, cubed",
+        "2 to 3 celery stalks, chopped",
+        "2 to 3 garlic cloves, minced",
+        "½ chicken bouillon cube",
+        "1 vegetable bouillon cube",
+        "Olive oil",
+        "Salt, pepper and oregano, to taste"
+      ],
+      "For the avgolemono": [
+        "1 egg",
+        "Juice of 1½ lemons, plus more to taste"
+      ]
+    },
+    "steps": [
+      [
+        "Make the broth.",
+        "Cover the chicken legs with water in a large pot. Bring to a boil, then simmer until tender and at least 165°F in the thickest part, away from the bone."
+      ],
+      [
+        "Pick the chicken.",
+        "Lift the legs out, leaving the broth in the pot. When cool enough to handle, pull the meat from the bones. Discard the skin and bones."
+      ],
+      [
+        "Simmer the vegetables.",
+        "Add the onion, carrots, potatoes, celery, garlic and both kinds of bouillon to the broth. Add a drizzle of olive oil, pepper and oregano. Top up with chicken broth if needed. Simmer until tender, then return the chicken and heat through."
+      ],
+      [
+        "Temper the egg.",
+        "Whisk the egg with the juice of one lemon in a bowl. Slowly whisk in a ladle of hot broth, then another one or two. Keep whisking as you pour."
+      ],
+      [
+        "Finish off the heat.",
+        "Turn off the heat and let the bubbling stop. Slowly stir in the egg mixture. Check for 160°F, warming gently if needed. Don’t let it boil. Add salt and the remaining lemon juice to taste."
+      ]
+    ],
+    "illustration": true,
+    "note": "A little extra olive oil and a good squeeze of lemon, just like Mamma makes."
   },
   {
     "id": "Crepe-Crepe-Crepe-Oh-My",

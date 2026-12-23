@@ -1216,6 +1216,80 @@
     "note": "A little extra olive oil and a good squeeze of lemon, just like Mamma makes."
   },
   {
+    "id": "Roasted-Red-Pepper-Tomato-Soup",
+    "description": "Basil and Parmesan",
+    "category": "Soups",
+    "dish": "Roasted Red Pepper & Tomato Purée Soup",
+    "subtitle": "with roasted garlic and smoked paprika",
+    "credit": "",
+    "timing": [
+      [
+        "Oven",
+        "400°F"
+      ],
+      [
+        "Roast",
+        "45 to 60 min"
+      ],
+      [
+        "Simmer",
+        "25 to 35 min"
+      ]
+    ],
+    "ingredients": {
+      "For the trays": [
+        "5 lb Roma tomatoes",
+        "6 large red bell peppers",
+        "1 large white onion",
+        "1 head of garlic",
+        "Olive oil",
+        "1 tsp smoked paprika",
+        "½ tsp dried oregano",
+        "½ tsp dried thyme",
+        "¼ tsp red pepper flakes, optional",
+        "Salt and black pepper"
+      ],
+      "For the pot": [
+        "2 cups chicken broth, plus extra",
+        "1 tsp dried basil",
+        "1 Tbsp balsamic vinegar",
+        "1 tsp honey, optional",
+        "2 Tbsp butter",
+        "½ cup milk or cream",
+        "¼ cup freshly grated Parmesan, plus more to serve",
+        "Fresh parsley or basil to serve"
+      ]
+    },
+    "steps": [
+      [
+        "Fill the trays.",
+        "Heat the oven to 400°F. Quarter the tomatoes and peppers, leaving the skins on. Seed the peppers and cut the onion into chunks. Spread everything on large rimmed baking sheets."
+      ],
+      [
+        "Season.",
+        "Drizzle generously with olive oil. Toss with paprika, oregano, thyme, salt, pepper and the optional pepper flakes. Slice the top off the garlic head, drizzle with oil, wrap in foil and tuck it onto a tray."
+      ],
+      [
+        "Roast for 45 to 60 minutes.",
+        "Look for soft tomatoes with caramelized edges and blistered, lightly charred pepper skins. Cool for 10 to 15 minutes."
+      ],
+      [
+        "Blend until silky.",
+        "Squeeze the garlic from its skins. Leave the tomato and pepper skins on. Once cool enough for your blender, purée everything with the pan juices in small batches, about 2 to 3 minutes."
+      ],
+      [
+        "Simmer.",
+        "Pour into a large pot with 2 cups of broth. Simmer over low heat for 20 to 30 minutes, stirring often. Thin with more broth as needed. Stir in the dried basil, balsamic vinegar and honey, if using."
+      ],
+      [
+        "Finish gently.",
+        "Stir in the butter and milk or cream, then melt in the Parmesan. Taste for salt and pepper. Simmer for 5 more minutes without boiling. Top each bowl with fresh herbs, Parmesan and a drizzle of olive oil."
+      ]
+    ],
+    "illustration": true,
+    "note": "Enjoy with warm, crusty sourdough bread! ♥"
+  },
+  {
     "id": "Crepe-Crepe-Crepe-Oh-My",
     "description": "Chocolate, fruit and nuts",
     "category": "Desserts",

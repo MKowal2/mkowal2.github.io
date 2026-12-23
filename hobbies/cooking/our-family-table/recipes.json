@@ -191,6 +191,58 @@
     "illustration": true
   },
   {
+    "id": "Lemon-Garlic-Herb-Labneh",
+    "description": "Mint, dill, parsley or cilantro",
+    "category": "Salads & sides",
+    "dish": "Lemon, Garlic & Herb Labneh",
+    "subtitle": "with fresh herbs and the zest of a whole lemon",
+    "credit": "",
+    "timing": [
+      [
+        "Labneh",
+        "500 g"
+      ],
+      [
+        "Garlic",
+        "1 to 2 cloves"
+      ],
+      [
+        "Herbs",
+        "1 to 2 Tbsp"
+      ]
+    ],
+    "ingredients": {
+      "For the bowl": [
+        "1 container (500 g) labneh",
+        "1 to 2 garlic cloves",
+        "Zest of 1 lemon",
+        "A pinch of salt, plus more to taste"
+      ],
+      "Fresh herbs": [
+        "1 to 2 Tbsp finely chopped mint, dill, parsley or cilantro, in any combination"
+      ]
+    },
+    "steps": [
+      [
+        "Grate the garlic and lemon.",
+        "Spoon the labneh into a bowl. Finely grate one garlic clove over it, then grate in the yellow zest of the lemon, leaving the white pith behind."
+      ],
+      [
+        "Chop the herbs.",
+        "Pick whichever herbs you have on hand. Chop them finely and measure out 1 to 2 tablespoons in total."
+      ],
+      [
+        "Stir and taste.",
+        "Mix the herbs and a pinch of salt into the labneh. Taste a spoonful. Grate in the second clove if you like it garlicky, then adjust the salt."
+      ],
+      [
+        "Serve with Gemista.",
+        "Spoon the labneh alongside the warm stuffed vegetables and pass the fresh bread around the table."
+      ]
+    ],
+    "illustration": true
+  },
+  {
     "id": "Matts-Guac",
     "description": "Extra lime and corn chips",
     "category": "Taco night",
@@ -872,6 +924,80 @@
       ]
     ],
     "illustration": true
+  },
+  {
+    "id": "Gemista",
+    "description": "Greek stuffed vegetables",
+    "category": "Main dishes",
+    "dish": "Gemista",
+    "subtitle": "Greek stuffed vegetables with rice and herbs",
+    "credit": "",
+    "timing": [
+      [
+        "Serves",
+        "4 to 6"
+      ],
+      [
+        "Oven",
+        "400°F"
+      ],
+      [
+        "Bake",
+        "About 1 hr 15 min"
+      ]
+    ],
+    "ingredients": {
+      "For the pan": [
+        "8 large tomatoes",
+        "2 to 3 green bell peppers",
+        "1 eggplant, optional",
+        "5 potatoes, peeled and quartered",
+        "1 cup olive oil, divided",
+        "½ cup vegetable stock, divided",
+        "Salt and black pepper"
+      ],
+      "For the filling": [
+        "1 lb ground beef or lamb",
+        "2 medium onions",
+        "4 garlic cloves, minced",
+        "1 zucchini, grated",
+        "⅓ cup chopped mint",
+        "¼ cup chopped parsley",
+        "2 Tbsp tomato paste",
+        "2 cups uncooked rice"
+      ],
+      "To serve": [
+        "Feta or labneh and plenty of fresh bread"
+      ]
+    },
+    "steps": [
+      [
+        "Save the lids.",
+        "Cut ¼ inch off the tops of the tomatoes and peppers. Seed the peppers. Scoop out the tomatoes, chop the pulp and keep every drop of juice. Slice a lid lengthwise off the eggplant, hollow it out and chop the flesh."
+      ],
+      [
+        "Arrange the pan.",
+        "Fit potatoes in one layer around the upright vegetables in a roasting pan. Peel the onions, save a few layers to stuff if you like and finely chop the rest."
+      ],
+      [
+        "Brown the meat.",
+        "Heat ½ cup oil in a large pan over medium-high heat. Season and brown the meat, about 10 minutes. Lift it out, leaving the oil. Sauté the onions for 5 to 6 minutes, then add the garlic for 1 minute."
+      ],
+      [
+        "Start the rice.",
+        "Stir in the eggplant flesh, zucchini, herbs and tomato paste. Add the rice and stir for 2 to 3 minutes. Return the meat with ¼ cup stock, tomato pulp and juices. Cook for 10 minutes. Season and take off the heat."
+      ],
+      [
+        "Stuff the vegetables.",
+        "Heat the oven to 400°F. Fill each vegetable ¾ full. Replace the lids. Spoon extra filling over potatoes. Add the rest of the stock and oil. Season."
+      ],
+      [
+        "Bake.",
+        "Cover with foil. Bake for about 75 minutes, uncovering halfway, until rice and potatoes are tender and the filling reaches 165°F. Serve warm with feta or Lemon, Garlic & Herb Labneh. For cold Gemista, chill in small portions within an hour and eat within 24 hours."
+      ]
+    ],
+    "illustration": true,
+    "note": "Kali and Karin aren’t big on peppers, so we do more tomatoes. Use 8 to 15 vegetables in all. In zucchini season, hollow out a few to stuff, too."
   },
   {
     "id": "Leek-Bean-Lemon-Stew",

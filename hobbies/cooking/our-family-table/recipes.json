@@ -243,6 +243,63 @@
     "illustration": true
   },
   {
+    "id": "Beet-Spinach-Salad",
+    "description": "Goat cheese, walnuts and pomegranate",
+    "category": "Salads & sides",
+    "dish": "Beet & Spinach Salad",
+    "subtitle": "with goat cheese, avocado and pomegranate",
+    "credit": "",
+    "timing": [
+      [
+        "Serves",
+        "4 as a side"
+      ],
+      [
+        "Prep",
+        "About 15 min"
+      ],
+      [
+        "Beets",
+        "Already cooked"
+      ]
+    ],
+    "ingredients": {
+      "For the salad": [
+        "5 cups baby spinach",
+        "2 medium cooked beets, peeled and cooled",
+        "1 ripe avocado",
+        "¼ small red onion",
+        "⅓ cup walnut halves",
+        "⅓ cup pomegranate seeds",
+        "⅓ cup crumbled goat cheese"
+      ],
+      "Lemon dressing": [
+        "1 Tbsp fresh lemon juice",
+        "3 Tbsp extra-virgin olive oil",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    "steps": [
+      [
+        "Start with the onion.",
+        "Slice the red onion as thinly as you can. Toss it with the lemon juice and a pinch of salt in a small bowl. Let it sit while you get the salad ready."
+      ],
+      [
+        "Cut up the beets.",
+        "Pat the beets dry and cut them into bite-sized cubes. Rinse the board and knife, then cut the avocado into chunks about the same size."
+      ],
+      [
+        "Dress the spinach.",
+        "Lift the onion out of the lemon juice and set it aside. Whisk the olive oil into the juice and add a few grinds of pepper. Toss the spinach with just enough dressing to coat the leaves."
+      ],
+      [
+        "Put it all together.",
+        "Spread the spinach in a wide, shallow bowl. Tuck in the beets and avocado and scatter the onion over top. Break up the walnuts by hand and add them with the pomegranate seeds. Drizzle on a little more dressing, crumble the goat cheese over everything and serve right away."
+      ]
+    ],
+    "illustration": true
+  },
+  {
     "id": "Matts-Guac",
     "description": "Extra lime and corn chips",
     "category": "Taco night",
@@ -1612,5 +1669,70 @@
       ]
     ],
     "illustration": true
+  },
+  {
+    "id": "Kalis-Peanut-Butter-Balls",
+    "description": "Maple syrup and a thin chocolate shell",
+    "category": "Desserts",
+    "dish": "Kali’s Reese’s Peanut Butter Balls",
+    "subtitle": "maple-sweetened centres in a thin chocolate shell",
+    "credit": "Adapted from What Robin Eats",
+    "timing": [
+      [
+        "Method",
+        "No bake"
+      ],
+      [
+        "Chill filling",
+        "Until firm"
+      ],
+      [
+        "Store",
+        "Fridge or freezer"
+      ]
+    ],
+    "ingredients": {
+      "Peanut butter filling": [
+        "1 cup smooth peanut butter",
+        "2 to 3 Tbsp maple syrup",
+        "¼ cup refined coconut oil, melted",
+        "1 Tbsp vanilla extract",
+        "2 to 3 Tbsp ready-to-eat almond flour",
+        "2 Tbsp pumpkin protein powder, optional"
+      ],
+      "Chocolate shell": [
+        "1¼ cups chocolate chips",
+        "1 tsp coconut oil"
+      ]
+    },
+    "steps": [
+      [
+        "Mix the filling.",
+        "Stir the peanut butter, melted coconut oil and vanilla with 2 Tbsp each of maple syrup and almond flour. Add the protein powder if using. Add more syrup to sweeten or more almond flour to thicken as needed."
+      ],
+      [
+        "Roll the balls.",
+        "For silicone moulds, go to step 3. Otherwise, chill until firm enough to roll. Shape small spoonfuls into balls and freeze on a parchment-lined tray until firm."
+      ],
+      [
+        "Melt the chocolate.",
+        "Microwave the chips and 1 tsp coconut oil in short bursts. Stir after each burst until smooth."
+      ],
+      [
+        "Dip and drain.",
+        "Dip each ball in chocolate. Lift it out with a fork and tap the fork on the rim to let the excess drip off. Slide it onto the parchment. Freeze until set."
+      ],
+      [
+        "Using silicone moulds?",
+        "Instead of dipping, freeze a thin layer of chocolate in each mould. Spoon in the filling, seal with more chocolate and freeze solid before popping them out."
+      ],
+      [
+        "Keep them cold.",
+        "Store airtight in the freezer or, for a softer centre, in the fridge."
+      ]
+    ],
+    "illustration": true,
+    "note": "You don’t want to put too much chocolate on the bottom or it’s too thick. — Kali",
+    "url": "https://whatrobineats.com/2026/10/10/healthy-reeses-peanut-butter-pumpkins/"
   }
 ]
